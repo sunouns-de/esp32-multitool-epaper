@@ -13,10 +13,15 @@ Firmware-Projekt für das Waveshare `ESP32-S3-Touch-ePaper-1.54` mit Akku, Touch
 - Wecker, RTC-Wakeup und sparsame Akku-Nutzung
 - globale Kontrolle für LEDs/Indikatoren
 
-## Setup auf Fedora
+## Setup
 
 ```bash
+# Fedora
 tools/install-fedora-esp-idf.sh
+
+# Arch
+tools/install-arch-esp-idf.sh
+
 . tools/idf-env.sh
 ```
 
